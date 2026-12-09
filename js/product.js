@@ -5,7 +5,7 @@ window.PRODUCTS = {
   'set1': {
     name: 'Navy Hoodie Set',
     price: 330,
-    images: ['../pic/set1.png'],
+    images: ['../pic/optimized/set1.webp'],
     description: 'A navy zip hoodie paired with cream trousers and a white tee. A clean, comfortable everyday set.',
     details: [['Material', 'SAMPLE: cotton fleece'], ['Fit', 'Relaxed'], ['Care', 'SAMPLE: machine wash cold']],
     set: ['Navy hoodie', 'White tee', 'Cream trousers'],
@@ -20,7 +20,7 @@ window.PRODUCTS = {
   'set2': {
     name: 'Black Hoodie',
     price: 220,
-    images: ['../pic/set2.jpg'],
+    images: ['../pic/optimized/set2.webp'],
     description: 'A plain black hoodie with a small embroidered detail on the chest. Simple, minimal and easy to style.',
     details: [['Material', 'SAMPLE: heavy cotton'], ['Fit', 'Oversized'], ['Care', 'SAMPLE: machine wash cold']],
     set: ['Black hoodie'],
@@ -35,7 +35,7 @@ window.PRODUCTS = {
   'set3': {
     name: 'Navy Graphic Sweatshirt',
     price: 245,
-    images: ['../pic/set3.png'],
+    images: ['../pic/optimized/set3.webp'],
     description: 'A navy crew-neck sweatshirt with a vintage college-style print, styled with light blue jeans and a cap.',
     details: [['Material', 'SAMPLE: brushed cotton'], ['Fit', 'Regular'], ['Care', 'SAMPLE: wash inside out']],
     set: ['Navy sweatshirt', 'Light blue jeans', 'Cap'],
@@ -50,7 +50,7 @@ window.PRODUCTS = {
   'set4': {
     name: 'Black Trousers',
     price: 200,
-    images: ['../pic/set4.png'],
+    images: ['../pic/optimized/set4.webp'],
     description: 'Straight black trousers with a clean line. They work with sneakers or with a smarter top.',
     details: [['Material', 'SAMPLE: cotton blend'], ['Fit', 'Straight'], ['Care', 'SAMPLE: machine wash cold']],
     set: ['Black trousers', 'White sneakers'],
@@ -65,7 +65,7 @@ window.PRODUCTS = {
   'set5': {
     name: 'Black Coat & Brown Trousers',
     price: 480,
-    images: ['../pic/set5.png'],
+    images: ['../pic/optimized/set5.webp'],
     description: 'A black coat worn over a white shirt, matched with deep brown trousers. A smart, layered look.',
     details: [['Material', 'SAMPLE: wool blend'], ['Fit', 'Regular'], ['Care', 'SAMPLE: dry clean only']],
     set: ['Black coat', 'White shirt', 'Brown trousers'],
@@ -80,7 +80,7 @@ window.PRODUCTS = {
   'set6': {
     name: 'Cream Sweatshirt & Green Trousers',
     price: 310,
-    images: ['../pic/set6.png'],
+    images: ['../pic/optimized/set6.webp'],
     description: 'A cream sweatshirt with a green print, paired with matching green trousers and a cap.',
     details: [['Material', 'SAMPLE: cotton fleece'], ['Fit', 'Relaxed'], ['Care', 'SAMPLE: wash inside out']],
     set: ['Cream sweatshirt', 'Green trousers', 'Green cap'],
@@ -95,7 +95,7 @@ window.PRODUCTS = {
   'set7': {
     name: 'Beige Collar Jacket',
     price: 340,
-    images: ['../pic/set7.png'],
+    images: ['../pic/optimized/set7.webp'],
     description: 'A light beige jacket with a contrast collar, worn with black trousers and white sneakers.',
     details: [['Material', 'SAMPLE: wool blend'], ['Fit', 'Regular'], ['Care', 'SAMPLE: dry clean only']],
     set: ['Beige jacket', 'Black trousers', 'White sneakers'],
@@ -110,7 +110,7 @@ window.PRODUCTS = {
   'set8': {
     name: 'Black Racing Jacket',
     price: 390,
-    images: ['../pic/set8.webp'],
+    images: ['../pic/optimized/set8.webp'],
     description: 'A black racing-style jacket with a white hood and colorful patches, styled with jeans and a red cap.',
     details: [['Material', 'SAMPLE: polyester blend'], ['Fit', 'Regular'], ['Care', 'SAMPLE: machine wash gentle']],
     set: ['Black racing jacket', 'Jeans', 'Red cap'],
@@ -125,7 +125,7 @@ window.PRODUCTS = {
   'set9': {
     name: 'Corduroy Overshirt Set',
     price: 360,
-    images: ['../pic/set9.webp'],
+    images: ['../pic/optimized/set9.webp'],
     description: 'Corduroy overshirts in cream and brown, layered over a black jacket for a warm, textured look.',
     details: [['Material', 'SAMPLE: corduroy cotton'], ['Fit', 'Relaxed'], ['Care', 'SAMPLE: machine wash cold']],
     set: ['Cream corduroy shirt', 'Brown corduroy shirt', 'Black jacket'],
@@ -140,7 +140,7 @@ window.PRODUCTS = {
   'set10': {
     name: 'White Graphic Sweatshirt',
     price: 255,
-    images: ['../pic/set10.webp'],
+    images: ['../pic/optimized/set10.webp'],
     description: 'A white sweatshirt with a bold front print, worn with black jeans and a blue beanie.',
     details: [['Material', 'SAMPLE: cotton fleece'], ['Fit', 'Oversized'], ['Care', 'SAMPLE: wash inside out']],
     set: ['White sweatshirt', 'Black jeans', 'Blue beanie'],
